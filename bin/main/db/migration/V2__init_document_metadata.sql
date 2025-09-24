@@ -1,6 +1,0 @@
-CREATE TABLE IF NOT EXISTS document_metadata (
-    id BIGSERIAL PRIMARY KEY,
-    filename TEXT NOT NULL,
-    file_hash VARCHAR(64) UNIQUE NOT NULL,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
