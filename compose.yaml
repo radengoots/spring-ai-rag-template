@@ -1,0 +1,22 @@
+services:
+  pgvector:
+    build: .
+
+    environment:
+      - 'POSTGRES_DB=latentgold'
+      - 'POSTGRES_PASSWORD=password'
+      - 'POSTGRES_USER=user'
+
+    labels:
+      - "org.springframework.boot.service-connection=postgres"
+
+    ports:
+      - '5432:5432'
+
+    security_opt:
+      - seccomp=unconfined # Enable io_luring mac
+
+    volumes:
+      - ./postgresql/postgresql.conf:/etc/postgresql/postgresql.conf
+
+    command: postgres -c config_file=/etc/postgresql/postgresql.conf
