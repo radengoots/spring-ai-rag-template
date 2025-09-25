@@ -7,7 +7,8 @@ Unlike a simple RAG pipeline, this template is configured with an **agentic proc
 the **vector database** and when to rely directly on the model.  
 
 The default datasource is the **LatentGOLD documentation**, but the setup is fully adaptable to **PDF documents** and **web pages**.  
-The model integration is based on **OpenAI models**.
+
+The model integration is based on **OpenAI models** (GPT 5).
 
 ---
 
